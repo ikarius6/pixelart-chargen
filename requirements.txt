@@ -1,0 +1,38 @@
+# Pixel Art Generator - Requirements
+# Install with: pip install -r requirements.txt
+# Note: For CUDA support, install torch separately:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+
+# Core dependencies
+diffusers==0.36.0
+transformers==4.57.3
+accelerate==1.12.0
+safetensors==0.7.0
+
+# PyTorch (CPU version - see note above for CUDA)
+torch==2.9.1
+torchvision==0.24.1
+
+# Image processing
+pillow==12.0.0
+scipy==1.15.3
+
+# HuggingFace Hub
+huggingface-hub==0.36.0
+tokenizers==0.22.2
+
+# Utilities
+numpy==2.2.6
+tqdm==4.67.1
+regex==2025.11.3
+pyyaml==6.0.3
+requests==2.32.5
+filelock==3.20.0
+packaging==25.0
+compel==2.3.1
+
+# UI
+gradio==6.3.0
+
+# Optional: xformers for faster inference (requires matching CUDA version)
+# xformers==0.0.33.post2

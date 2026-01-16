@@ -1,0 +1,6 @@
+# Ignore virtual environment directory
+venv/
+.venv/
+*.png
+__pycache__
+*.safetensors
